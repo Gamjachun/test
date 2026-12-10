@@ -1,89 +1,59 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Welcome to Firebase Hosting</title>
-
-    <!-- update the version number as needed -->
-    <script defer src="/__/firebase/13.4.0/firebase-app-compat.js"></script>
-    <!-- include only the Firebase features as you need -->
-    <script defer src="/__/firebase/13.4.0/firebase-auth-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-database-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-firestore-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-functions-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-messaging-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-storage-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-analytics-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-remote-config-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-performance-compat.js"></script>
-    <!-- 
-      initialize the SDK after all desired features are loaded, set useEmulator to false
-      to avoid connecting the SDK to running emulators.
-    -->
-    <script defer src="/__/firebase/init.js?useEmulator=true"></script>
-
-    <style media="screen">
-      body { background: #ECEFF1; color: rgba(0,0,0,0.87); font-family: Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; }
-      #message { background: white; max-width: 360px; margin: 100px auto 16px; padding: 32px 24px; border-radius: 3px; }
-      #message h2 { color: #ffa100; font-weight: bold; font-size: 16px; margin: 0 0 8px; }
-      #message h1 { font-size: 22px; font-weight: 300; color: rgba(0,0,0,0.6); margin: 0 0 16px;}
-      #message p { line-height: 140%; margin: 16px 0 24px; font-size: 14px; }
-      #message a { display: block; text-align: center; background: #039be5; text-transform: uppercase; text-decoration: none; color: white; padding: 16px; border-radius: 4px; }
-      #message, #message a { box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); }
-      #load { color: rgba(0,0,0,0.4); text-align: center; font-size: 13px; }
-      @media (max-width: 600px) {
-        body, #message { margin-top: 0; background: white; box-shadow: none; }
-        body { border-top: 16px solid #ffa100; }
-      }
-    </style>
-  </head>
-  <body>
-    <div id="message">
-      <h2>파이어베이스</h2>
-      <h1>Firebase Hosting Setup Complete</h1>
-      <p>You're seeing this because you've successfully setup Firebase Hosting. Now it's time to go build something extraordinary!</p>
-      <a target="_blank" href="https://firebase.google.com/docs/hosting/">Open Hosting Documentation</a>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Central Christian Academy - 중앙기독학교</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+  <!-- Dynamic Glassmorphic Navigation -->
+  <nav class="fixed w-full z-50 backdrop-blur-md bg-white/70 border-b border-slate-100 px-6 py-4 flex justify-between items-center">
+    <div class="text-xl font-bold text-blue-900 tracking-wider">CCA 중앙기독학교</div>
+    <div class="hidden md:flex gap-8 text-sm font-semibold text-slate-600">
+      <a href="#" class="hover:text-blue-900 transition">학교소개</a>
+      <a href="#" class="hover:text-blue-900 transition">입학안내</a>
+      <a href="#" class="hover:text-blue-900 transition">CCAM 방송국</a>
     </div>
-    <p id="load">Firebase SDK Loading&hellip;</p>
+  </nav>
 
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        const loadEl = document.querySelector('#load');
-        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
-        // // The Firebase SDK is initialized and available here!
-        //
-        // firebase.auth().onAuthStateChanged(user => { });
-        // firebase.database().ref('/path/to/ref').on('value', snapshot => { });
-        // firebase.firestore().doc('/foo/bar').get().then(() => { });
-        // firebase.functions().httpsCallable('yourFunction')().then(() => { });
-        // firebase.messaging().requestPermission().then(() => { });
-        // firebase.storage().ref('/path/to/ref').getDownloadURL().then(() => { });
-        // firebase.analytics(); // call to activate
-        // firebase.analytics().logEvent('tutorial_completed');
-        // firebase.performance(); // call to activate
-        //
-        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
+  <!-- Hero Section with Smooth Typography -->
+  <section class="pt-36 pb-20 px-6 max-w-7xl mx-auto text-center">
+    <span class="bg-blue-50 text-blue-700 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">Education in Christ</span>
+    <h1 class="mt-6 text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight">
+      가정, 교회, 학교가<br class="md:hidden"><span class="text-blue-900"> 한 울타리</span> 안에서 연합하는 교육
+    </h1>
+    <p class="mt-6 text-base md:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+      중앙기독학교는 가정, 학교, 교회가 함께 자녀들을 예수님의 제자로 양육하는 교육공동체입니다. 배움과 영성이 하나 되는 미래형 캠퍼스로 초대합니다.
+    </p>
+    <div class="mt-10 flex flex-wrap justify-center gap-4">
+      <button class="bg-blue-900 hover:bg-blue-800 text-white font-semibold px-8 py-3.5 rounded-xl transition shadow-lg shadow-blue-900/10">입학 안내 바로가기</button>
+      <button class="bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 font-semibold px-8 py-3.5 rounded-xl transition">CCAM 방송 시청</button>
+    </div>
+  </section>
 
-        try {
-          let app = firebase.app();
-          let features = [
-            'auth', 
-            'database', 
-            'firestore',
-            'functions',
-            'messaging', 
-            'storage', 
-            'analytics', 
-            'remoteConfig',
-            'performance',
-          ].filter(feature => typeof app[feature] === 'function');
-          loadEl.textContent = `Firebase SDK loaded with ${features.join(', ')}`;
-        } catch (e) {
-          console.error(e);
-          loadEl.textContent = 'Error loading the Firebase SDK, check the console.';
-        }
-      });
-    </script>
-  </body>
+  <!-- Core Concept Grid (Three Houses) -->
+  <section class="py-16 bg-white border-t border-slate-100 px-6">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-center text-2xl font-bold text-slate-900 mb-12">가장 아름다운 연합, 세 채의 집</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition duration-300">
+          <div class="text-3xl mb-4">🏠</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">가정 (Home)</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">신앙 교육의 절대적인 중요성이 시작되고 실천되는 첫 번째 성소입니다.</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition duration-300">
+          <div class="text-3xl mb-4">⛪</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">교회 (Church)</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">말씀과 진리 안에서 영적 자녀들을 사랑으로 품어내는 믿음의 터전입니다.</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition duration-300">
+          <div class="text-3xl mb-4">🏫</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">학교 (School)</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">지성과 영성을 겸비하여 세상의 빛과 소금이 되도록 훈련하는 공동체입니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
 </html>
